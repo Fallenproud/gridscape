@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Gridscape",
+  "description": "An infinite spatial canvas for exploring interconnected concepts using AI-generated text and contextual imagery.\nadittional scope suggested : \"using the Antigravity agent\u0027s capabilities to its maximum powers for further scaling and expansion\".",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
