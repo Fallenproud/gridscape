@@ -1,6 +1,6 @@
 {
   "name": "Remix: Gridscape",
-  "description": "An infinite spatial canvas for exploring interconnected concepts using AI-generated text and contextual imagery.\nadittional scope suggested : \"using the Antigravity agent\u0027s capabilities to its maximum powers for further scaling and expansion\".",
+  "description": "Multi-engine AI suite featuring Gridscape spatial canvas, TICKR++ financial research agent, AI Data Analyst, and Omni Product Studio.",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
